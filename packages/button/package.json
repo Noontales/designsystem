@@ -1,0 +1,17 @@
+{
+  "name": "@noontales/button",
+  "version": "0.0.1",
+  "private": false,
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "pnpm run build:js && pnpm run build:types",
+    "build:js": "esbuild src/index.js --bundle --minify --format=esm --outfile=dist/index.js",
+    "build:types": "tsc -p ../../tsconfig.json --outDir dist"
+  }
+}

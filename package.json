@@ -1,0 +1,20 @@
+{
+  "name": "@noontales/root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@9.15.9",
+  "pnpm": {},
+  "devDependencies": {
+    "esbuild": "^0.27.2",
+    "turbo": "^2.7.2"
+  }
+}
